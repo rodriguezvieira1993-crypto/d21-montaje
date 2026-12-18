@@ -326,7 +326,6 @@ mod d21_tests {
         for (en, prohibido) in [
             ("Couldn't open C:/x/entrevista.mov: unsupported codec", "Couldn't open"),
             ("Couldn't show C:/x in the file manager: denied", "file manager"),
-            ("Opened https://atlas-app.7iw1lw.easypanel.host", "Opened"),
         ] {
             let es = traducir_con(en, &p, sin_catalogo);
             assert!(!es.contains(prohibido), "queda «{prohibido}» en inglés: {es}");

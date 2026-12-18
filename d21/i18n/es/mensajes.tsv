@@ -6,7 +6,6 @@
 
 Couldn't open {path}: {error}	No se pudo abrir {path}: {error}
 Couldn't show {path} in the file manager: {error}	No se pudo mostrar {path} en el explorador de archivos: {error}
-Opened {url}	Se abrió {url}
 Edit Original opens media files only; “{name}” is not one	«Editar original» solo abre archivos de medios; «{name}» no lo es
 Export queue finished ({failed} failed)	La cola de exportación terminó ({failed} con error)
 Dolby Vision profile {} has no HDR10, SDR or HLG base layer, so FilmCraft can't show it	El perfil Dolby Vision {} no tiene capa base HDR10, SDR ni HLG, así que D21 Montaje no puede mostrarlo
