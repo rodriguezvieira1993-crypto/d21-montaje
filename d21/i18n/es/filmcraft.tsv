@@ -1,0 +1,29 @@
+# D21 Montaje · filas propias del catálogo español (contexto TAB inglés TAB español).
+# Van ANTES del catálogo de FilmCraft (crates/ui-egui/src/i18n.rs): para un mismo contexto e inglés
+# gana la primera fila, así que estas reemplazan las de upstream. Sala limpia: escritas desde el
+# significado del inglés. Trato de «usted», como el catálogo del programa.
+
+	About FilmCraft	Acerca de D21 Montaje
+	FilmCraft Help…	Ayuda de D21 Montaje…
+	FilmCraft on GitHub	D21 Montaje en GitHub
+	FilmCraft on getartcraft.com	D21 Montaje en getartcraft.com
+	Selection as FilmCraft Project…	Selección como proyecto de D21 Montaje…
+	FilmCraft was closed while “{name}” had unsaved changes.	D21 Montaje se cerró mientras “{name}” tenía cambios sin guardar.
+	FilmCraft quit unexpectedly while “{name}” had unsaved changes.	D21 Montaje se cerró de forma inesperada mientras “{name}” tenía cambios sin guardar.
+	FilmCraft keeps the rest of the RAM free for other applications.	D21 Montaje deja el resto de la RAM libre para otras aplicaciones.
+	FilmCraft Graphics Template	Plantilla de gráficos de D21 Montaje
+	Saved as a FilmCraft graphics template (.fcgt) in your templates folder.	Se guarda como plantilla de gráficos de D21 Montaje (.fcgt) en tu carpeta de plantillas.
+	Changes are copied in the background a moment after each edit. If FilmCraft quits unexpectedly, they are offered the next time it starts.	Los cambios se copian en segundo plano poco después de cada edición. Si D21 Montaje se cierra de forma inesperada, se ofrecen la próxima vez que se inicie.
+	Hardware decoding: Auto uses the system's video decoder (VideoToolbox on macOS, Media Foundation on Windows, VA-API or NVDEC for H.264 and HEVC on Linux) for the streams it supports, and FilmCraft's own decoder for everything else or if the hardware fails. Media that is already open keeps its decoder until it is reopened.	Descodificación por hardware: Automático usa el descodificador de video del sistema (VideoToolbox en macOS, Media Foundation en Windows, VA-API o NVDEC para H.264 y HEVC en Linux) para los flujos que admite, y el descodificador propio de D21 Montaje para todo lo demás o si falla el hardware. Los medios ya abiertos mantienen su descodificador hasta que se vuelven a abrir.
+	Hide FilmCraft	Ocultar D21 Montaje
+	No plugins are installed. Changes will take effect the next time you start FilmCraft.	No hay complementos instalados. Los cambios se aplicarán la próxima vez que inicies D21 Montaje.
+	The media cache holds render previews of unsaved projects and other files FilmCraft can recreate. Deleting them is always safe; FilmCraft rebuilds them as needed.	La caché de medios guarda previsualizaciones procesadas de proyectos sin guardar y otros archivos que D21 Montaje puede volver a crear. Eliminarlos siempre es seguro; D21 Montaje los regenera cuando hace falta.
+	FilmCraft Project	Proyecto de D21 Montaje
+	Not supported by FilmCraft's encoders yet	Los codificadores de D21 Montaje aún no lo admiten
+	FilmCraft hit an error	D21 Montaje ha encontrado un error
+	Quit FilmCraft	Salir de D21 Montaje
+	Not supported in FilmCraft yet	D21 Montaje aún no lo admite
+	FilmCraft always composites in linear light	D21 Montaje siempre compone en luz lineal
+	Shows the version, community links and credits in a FilmCraft window.	Muestra la versión, los enlaces de la comunidad y los créditos en una ventana de D21 Montaje.
+	H.265 (HEVC) needs a hardware encoder (NVENC on NVIDIA GPUs, VideoToolbox on macOS); none was found on this machine, and FilmCraft has no software H.265 encoder yet. Choose H.264 or ProRes instead.	H.265 (HEVC) necesita un codificador por hardware (NVENC en GPU NVIDIA, VideoToolbox en macOS); no se encontró ninguno en este equipo y D21 Montaje aún no tiene un codificador H.265 por software. Elija H.264 o ProRes.
+	AV1 needs a hardware encoder; none was found on this machine, and FilmCraft has no software AV1 encoder yet.	AV1 necesita un codificador por hardware; no se encontró ninguno en este equipo y D21 Montaje aún no tiene un codificador AV1 por software.

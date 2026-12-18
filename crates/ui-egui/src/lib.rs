@@ -101,6 +101,9 @@ use state::UiState;
 
 mod app;
 mod audio;
+mod d21_atlas; // D21
+pub(crate) mod d21_es; // D21
+mod d21_privado; // D21
 mod gpu;
 mod hooks;
 

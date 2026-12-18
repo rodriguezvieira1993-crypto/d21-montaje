@@ -26,6 +26,7 @@ macro_rules! uic {
 }
 
 pub const UI_COMMANDS: &[UiCommand] = &[
+    uic!("d21.panelAtlas", "Panel ATLAS", ["ATLAS"], None), uic!("d21.abrirAtlas", "Abrir ATLAS", ["ATLAS"], None), // D21
     uic!("window.dockAction", "Docking Action", [], None),
     uic!("window.dockPanel", "Dock Panel", [], None),
     uic!("window.floatPanel", "Undock Panel", [], None),
@@ -702,6 +703,7 @@ pub(crate) fn runs_without_project(id: &str) -> bool {
     FILE.contains(&id)
         || matches!(id, "mode.home" | "home.hideDemoProject" | "command.list" | "state.inspect" | "fonts.list")
         || PREFIXES.iter().any(|p| id.starts_with(p))
+        || id.starts_with("d21.") // D21: el menú ATLAS funciona sin proyecto
 }
 
 fn route(
@@ -711,6 +713,7 @@ fn route(
     params: Value,
     pasted: Option<craft::ui::runtime::commands::ClipContent>,
 ) -> Result<Value, String> {
+    if let Some(r) = crate::d21_atlas::comando(app, ctx, id) { return r; } // D21
     // The menus show a project's commands disabled with no project open; a shortcut or a click that still names one
     // is answered, not run on the empty project in its place. An explicit `engine.execute` runs on it, and the edit
     // commands a focused text field takes (a Settings field) reach the field.

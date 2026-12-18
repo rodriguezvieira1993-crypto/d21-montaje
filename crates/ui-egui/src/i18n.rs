@@ -57,7 +57,7 @@ pub static EMBEDDED: &Embedded = &[
     ("bs", "", include_str!("i18n/bs.tsv")),
     ("cs", "", include_str!("i18n/cs.tsv")),
     ("de", "", include_str!("i18n/de.tsv")),
-    ("es", "", include_str!("i18n/es.tsv")),
+    ("es", "", concat!(include_str!("../../../d21/i18n/es/filmcraft.tsv"), include_str!("i18n/es.tsv"))), // D21: lo de D21 primero
     ("fr", "", include_str!("i18n/fr.tsv")),
     ("hi", "", include_str!("i18n/hi.tsv")),
     ("id", "", include_str!("i18n/id.tsv")),

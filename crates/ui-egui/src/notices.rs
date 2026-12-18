@@ -39,7 +39,7 @@ impl Notice {
 
     /// Posts the card. A measuring run posts nothing, so the next real pass posts it.
     fn post(&mut self, ctx: &egui::Context) {
-        let card = PostedNotice::new(self.title.clone()).sticky().message(self.lines.join("\n")).automation_key("notice");
+        let card = PostedNotice::new(self.title.clone()).sticky().message(crate::d21_es::traducir(&self.lines.join("\n")).into_owned()) /* D21 */.automation_key("notice");
         self.posted = NoticeCenter::new().post(ctx, &card, &[]);
     }
 }

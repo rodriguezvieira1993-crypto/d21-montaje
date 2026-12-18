@@ -153,6 +153,7 @@ pub fn show(app: &mut FilmcraftApp, ui: &mut egui::Ui, _cx: &mut BodyCx<'_>) {
             let app: &mut FilmcraftApp = &mut guard;
             let ctx = ui.ctx().clone();
             // Community: a labelled Discord button, always one click away (Home's footer has it too).
+            if crate::d21_privado::muestra_discord() { // D21: sin Discord
             let discord = Button::new("Discord")
                 .icon(IconId::new("chat"))
                 .variant(Variant::Custom(DISCORD_PILL))
@@ -162,6 +163,7 @@ pub fn show(app: &mut FilmcraftApp, ui: &mut egui::Ui, _cx: &mut BodyCx<'_>) {
             if clicked(&discord) {
                 crate::links::open(app, &ctx, crate::links::DISCORD);
             }
+            } // D21
             let rows: Vec<CommandRef> = WORKSPACE_ACTIONS.iter().map(|action| CommandRef::new(format!("window.workspace.{action}"))).collect();
             // The workspace lays out the editor's panels; picked on Home, it is the layout the editor opens in.
             let switched = WorkspaceSwitcher::new(&app.workspaces)

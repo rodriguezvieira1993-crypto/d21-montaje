@@ -96,7 +96,7 @@ impl Default for Runtime {
             updater: Updater::new(&crate::UPDATE_APP, env!("CARGO_PKG_VERSION")).with_translator(translate),
             dialogs: DialogHost::new(),
             startup_check: false,
-            disabled: false,
+            disabled: crate::d21_privado::SIN_ACTUALIZADOR, // D21: se actualiza por el D21 Launcher
             check_requested: false,
             repaint: None,
             manual_window_open: false,

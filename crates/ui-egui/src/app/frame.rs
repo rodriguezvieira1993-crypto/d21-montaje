@@ -207,7 +207,7 @@ impl FilmcraftApp {
                 }
             }
         }
-        if !self.ui.status.is_empty() { self.ui.status.clone() } else { self.hint_text() }
+        if !self.ui.status.is_empty() { crate::d21_es::traducir(&self.ui.status).into_owned() } else { self.hint_text() } // D21
     }
 
     /// The running job (export / render previews), if any; plays the rendered range when a preview

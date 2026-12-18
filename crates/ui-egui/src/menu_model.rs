@@ -13,7 +13,7 @@ use crate::dock::PanelKind;
 use crate::menus::{self, UI_COMMANDS};
 
 /// The nine menus, left to right.
-pub const MENUS: [&str; 9] = ["File", "Edit", "Clip", "Sequence", "Markers", "Graphics", "View", "Window", "Help"];
+pub const MENUS: [&str; 10] = ["File", "Edit", "Clip", "Sequence", "Markers", "Graphics", "View", "Window", "ATLAS", "Help"]; // D21: menú «ATLAS»
 
 /// One item of the bar as `ui.menu.list` and `examples/menu_tree.rs` list it.
 #[derive(Clone, Debug, PartialEq, serde::Serialize)]
@@ -136,6 +136,7 @@ fn rows(app: &FilmcraftApp) -> Vec<Row> {
     let workspaces = crate::panels::workspaces::workspace_rows(app);
     let actions = rows.iter().position(|r| r.path == ["Window", "Workspaces"]).unwrap_or(rows.len());
     rows.splice(actions..actions, workspaces);
+    crate::d21_privado::quitar_del_menu(&mut rows); // D21
     rows
 }
 

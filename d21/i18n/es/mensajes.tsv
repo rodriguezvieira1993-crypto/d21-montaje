@@ -1,0 +1,46 @@
+# D21 Montaje · plantillas de los avisos del motor (inglés TAB español; {…} son los datos)
+# Los textos de la interfaz ya los traduce el catálogo de FilmCraft (es.tsv); aquí van los errores que
+# el motor arma con format! y llegan tal cual a la barra de estado y a los avisos.
+# Traducciones propias de D21, escritas desde el significado llano del inglés (sala limpia: sin
+# consultar la traducción de otros programas). Trato de «usted». Columnas separadas por TAB.
+
+Couldn't open {path}: {error}	No se pudo abrir {path}: {error}
+Couldn't show {path} in the file manager: {error}	No se pudo mostrar {path} en el explorador de archivos: {error}
+Opened {url}	Se abrió {url}
+Edit Original opens media files only; “{name}” is not one	«Editar original» solo abre archivos de medios; «{name}» no lo es
+Export queue finished ({failed} failed)	La cola de exportación terminó ({failed} con error)
+Dolby Vision profile {} has no HDR10, SDR or HLG base layer, so FilmCraft can't show it	El perfil Dolby Vision {} no tiene capa base HDR10, SDR ni HLG, así que D21 Montaje no puede mostrarlo
+Transcribed {words} word(s); the audio of {} clips could not be read ({e}, …)	Se transcribieron {words} palabras; no se pudo leer el audio de {} clips ({e}, …)
+Upgraded project from schema v{from} to v{}; the original is kept as a backup when you save	El proyecto se actualizó del formato v{from} al v{}; al guardar se conserva el original como copia de seguridad
+Warp Stabilizer: could not save the analysis: {err}	Estabilizador de deformación: no se pudo guardar el análisis: {err}
+a sequence cannot be nested inside itself (\u{201c}{name}\u{201d})	una secuencia no se puede anidar dentro de sí misma (\u{201c}{name}\u{201d})
+all {} effect slots are in use	los {} espacios de efectos están ocupados
+all {} send slots are in use	los {} espacios de envío están ocupados
+audio track {v} is locked or has clips there	la pista de audio {v} está bloqueada o tiene clips en ese lugar
+cannot remix: audio is longer than {} minutes	no se puede remezclar: el audio dura más de {} minutos
+clip {} has no Volume	el clip {} no tiene Volumen
+clip {} is not a graphic clip	el clip {} no es un clip de gráficos
+could not remove {}: {e}	no se pudo quitar {}: {e}
+could not start the job: {e}	no se pudo iniciar la tarea: {e}
+could not snapshot the unsaved project before replacing it: {e}	no se pudo guardar una copia del proyecto sin guardar antes de reemplazarlo: {e}
+export failed: {e}	la exportación falló: {e}
+ffmpeg could not write {name}	ffmpeg no pudo escribir {name}
+ffmpeg has no {encoder} for {name}	ffmpeg no tiene {encoder} para {name}
+input failed: {error}; check Settings > Audio Hardware and select a working input, then retry	falló la entrada: {error}; revise Ajustes > Hardware de audio, elija una entrada que funcione y vuelva a intentarlo
+internal error in `{id}` (see the crash log); the command did not complete	error interno en `{id}` (vea el registro de fallos); la acción no terminó
+item {} is not a clip	el elemento {} no es un clip
+item {} is not file media	el elemento {} no es un archivo de medios
+item {} is not media	el elemento {} no es un medio
+lost track after {} frame(s): not enough detail inside the mask	se perdió el seguimiento después de {} fotogramas: no hay suficiente detalle dentro de la máscara
+media {} is offline	el medio {} está sin conexión
+preset file is too large ({} MB; the limit is {} MB)	el archivo de ajustes preestablecidos es demasiado grande ({} MB; el límite es {} MB)
+project file is {} bytes, over the {MAX_PROJECT_BYTES} byte limit	el archivo del proyecto tiene {} bytes, más que el límite de {MAX_PROJECT_BYTES} bytes
+the bin `{}` contains no exportable clips or sequences ({details})	la bandeja `{}` no tiene clips ni secuencias que se puedan exportar ({details})
+the bin `{}` is empty	la bandeja `{}` está vacía
+the previous download of {} is still stopping; try again in a moment	la descarga anterior de {} todavía se está deteniendo; inténtelo de nuevo en un momento
+the speech model `{id}` is not downloaded: Transcribe in the Text panel offers to download it, or run transcript.downloadModel	el modelo de voz `{id}` no está descargado: «Transcribir» en el panel Texto ofrece descargarlo
+there is already a preset named “{name}”	ya hay un ajuste preestablecido llamado «{name}»
+there is no track {}{n}	no existe la pista {}{n}
+two clips are named {name}; attach their proxies one at a time	hay dos clips llamados {name}; adjunte sus proxies de uno en uno
+the script is longer than {} KB	el guion ocupa más de {} KB
+Open or start a project first.	Primero abra o cree un proyecto.

@@ -587,6 +587,7 @@ impl eframe::App for FilmcraftApp {
         #[cfg(not(target_arch = "wasm32"))]
         crate::framework::before_ui(&ui.ctx().clone(), frame);
         self.ui_inner(ui, frame);
+        crate::d21_atlas::ventana(self, &ui.ctx().clone()); // D21: la ventana del panel ATLAS
         #[cfg(not(target_arch = "wasm32"))]
         self.pump_file_panels(ui.ctx(), frame);
     }

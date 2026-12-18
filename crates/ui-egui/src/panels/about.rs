@@ -99,7 +99,7 @@ pub(crate) fn wordmark() -> AboutImage {
 pub(crate) fn info() -> AboutInfo {
     let globe = || IconId::new("globe");
     let code = || IconId::new("code");
-    AboutInfo::new(
+    crate::d21_privado::acerca(AboutInfo::new( // D21
         crate::os_window::name(),
         tl!("A clean-room, pure-Rust non-linear video editor. Part of the ArtCraft family.").to_owned(),
         crate::os_window::display_version(),
@@ -112,7 +112,7 @@ pub(crate) fn info() -> AboutInfo {
         AboutLink::new(tl!("Source code on GitHub").to_owned(), links::GITHUB).icon(code()),
         AboutLink::new(tl!("Report an issue").to_owned(), links::ISSUES).icon(code()),
     ])
-    .built_with(tl!("MIT OR Apache-2.0. Fonts: Inter, Noto Serif and JetBrains Mono (SIL OFL 1.1).").to_owned())
+    .built_with(tl!("MIT OR Apache-2.0. Fonts: Inter, Noto Serif and JetBrains Mono (SIL OFL 1.1).").to_owned()))
 }
 
 /// The contributor and model credits baked in at build time.

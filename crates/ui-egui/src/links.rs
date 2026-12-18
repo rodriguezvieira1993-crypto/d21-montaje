@@ -77,6 +77,7 @@ pub fn menu_hint(command: &str) -> Option<String> {
 /// ([`show_failed`]), so the click is never silently lost. `_app` takes no part: the failure
 /// reaches it through the drain.
 pub fn open(_app: &mut crate::FilmcraftApp, ctx: &egui::Context, url: &str) {
+    if crate::d21_privado::bloquear(_app, url) { return; } // D21
     request_open(ctx, OpenRequest::url(url, true));
     ctx.request_repaint();
 }
